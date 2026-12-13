@@ -1,0 +1,20 @@
+{
+  "name": "textual_fastdatatable",
+  "package": "textual-fastdatatable",
+  "version": "1.0.0",
+  "title": "مكتبة textual_fastdatatable للغة APL",
+  "description": "مكتبة textual_fastdatatable للغة APL. كلمات عربية للغة APL تلف حزمة textual_fastdatatable.",
+  "entry": "textual_fastdatatable_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "textual-fastdatatable"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "textual_fastdatatable"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-textual_fastdatatable"
+}
