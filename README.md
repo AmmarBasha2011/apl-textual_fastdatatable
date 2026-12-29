@@ -1,3 +1,5 @@
+Last updated: 2026-12-13
+
 # مكتبة textual_fastdatatable للغة APL
 
 مكتبة textual_fastdatatable للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `textual_fastdatatable`.
